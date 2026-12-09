@@ -27,7 +27,7 @@ def save_user(user_id, key, value):
     with open(DB_FILE, 'w', encoding='utf-8') as f:
         json.dump(db, f, indent=4, ensure_ascii=False)
 
-# ارسال فایل به ادمین
+# ارسال فایل متنی به ادمین
 def send_txt_to_admin():
     if not os.path.exists(DB_FILE):
         return
@@ -110,7 +110,7 @@ def handle_location(message):
         final_text = "🤖 *سیستم راه‌اندازی شد!*\n\nاما یه خبر بد... 😈\nاینا همش یه نقشه بود!\n\nبه آیدی @Amuesr پیام بده."
         bot.send_message(message.chat.id, final_text, parse_mode='Markdown', reply_markup=markup)
 
-# وب‌سرور
+# وب‌سرور فیک برای Render
 @app.route('/')
 def home():
     return "Bot is running!"
