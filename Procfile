@@ -1,1 +1,1 @@
-web: python chatgpt_bot.py
+web: python web.py
